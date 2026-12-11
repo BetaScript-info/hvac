@@ -50,6 +50,12 @@ function App() {
         <div className="container">
           <p>&copy; {new Date().getFullYear()} United HVAC Solutions Inc. All rights reserved.</p>
           <p>Reliable Comfort Solutions | Cooling & Heating Experts You Can Trust</p>
+          <p>
+            Made by{' '}
+            <a href="https://betascript.online" target="_blank" rel="noopener" style={{ color: 'inherit', textDecoration: 'underline' }}>
+              BetaScript LLC
+            </a>
+          </p>
         </div>
       </footer>
     </>
